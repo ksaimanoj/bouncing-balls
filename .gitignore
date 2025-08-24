@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Build
+/dist/
+/build/
+
+# Environment
+.env
+.env.*
+
+# Others
+*.swp
+*.swo
